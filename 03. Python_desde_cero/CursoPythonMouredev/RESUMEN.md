@@ -68,6 +68,29 @@ Para los ejemplos de esta tabla: `language = 'Python'`.
 
 > Los métodos de `str` **no modifican la cadena original**: devuelven una cadena nueva (o un valor de otro tipo).
 
+### Conceptos fundamentales: objetos, variables y mutabilidad
+
+| Concepto | Definición |
+|---|---|
+| Objeto | Entidad que posee identidad, tipo y valor. |
+| Variable | Nombre que hace referencia a un objeto. |
+| Asignación | Vincular una variable con un objeto. |
+| Reasignación | Cambiar el objeto al que hace referencia una variable. |
+| Mutabilidad | Capacidad de un objeto de modificar su contenido conservando su identidad. |
+| Inmutabilidad | Imposibilidad de modificar el valor de un objeto una vez creado. |
+
+#### Diferencia entre modificación y reasignación
+
+- **Modificar un objeto:** alterar su contenido sin sustituir el objeto.
+- **Reasignar una variable:** hacer que la variable pase a referenciar otro objeto.
+
+#### Principios fundamentales
+
+- **La inmutabilidad es una propiedad del objeto, no de la variable.**
+- **Una variable no es el objeto en sí mismo, sino un nombre que lo referencia.**
+- Asignar una variable a otra no implica crear una copia del objeto.
+- Reasignar una variable no modifica el objeto original ni las demás variables que lo referencian.
+
 ## 5. Métodos de búsqueda y conteo
 
 Para varios ejemplos: `text = 'Hola a todo el mundo'`.
