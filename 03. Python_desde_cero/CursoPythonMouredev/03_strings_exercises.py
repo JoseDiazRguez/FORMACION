@@ -1,3 +1,5 @@
+import hashlib
+
 # 1. Concatena la cadena 'Thirty', 'Days', 'Of', 'Python' en una sola cadena, 'Thirty Days Of Python'.
 
 list = ['Thirty', 'Days', 'Of', 'Python']
@@ -60,37 +62,109 @@ print(company_2.replace('For All','para todos'))    # Python para todos
 print(company.split())          # ['Coding', 'For', 'All']
 
 # 14. "Facebook, Google, Microsoft, Apple, IBM, Oracle, Amazon" divide la cadena en la coma.
-# 15. ¿Cuál es el carácter en el índice 0 en la cadena Coding For All ?
-# 16. ¿Cuál es el último índice de la cadena Coding For All ?
+
+company_2 = "Facebook, Google, Microsoft, Apple, IBM, Oracle, Amazon"
+print(company_2.split(', '))
+
+# 15. ¿Cuál es el carácter en el índice 0 en la cadena Coding For All?
+
+print(company[0])
+
+# 16. ¿Cuál es el último índice de la cadena Coding For All?
+
+print(company[-1])
+
 # 17. ¿Qué carácter se encuentra en el índice 10 de la cadena "Coding For All"?
+
+print(company[10])
+
 # 18. Crea un acrónimo o una abreviatura para el nombre 'Python para todos'.
+
+company_2 = company.replace('Coding','Python').split()
+abbreviation = company_2[0][0] + company_2[1][0] + company_2[2][0]
+print(abbreviation)
+
 # 19. Crea un acrónimo o una abreviatura para el nombre "Coding For All".
+
+company_2 = company.split()
+abbreviation = company_2[0][0] + company_2[1][0] + company_2[2][0]
+print(abbreviation)
+
 # 20. Utilice el índice para determinar la posición de la primera aparición de C en Coding For All.
+
+print(company.find('C'))
+
 # 21. Utilice el índice para determinar la posición de la primera aparición de F en Coding For All.
+
+print(company.find('F'))
+
 # 22. Utilice rfind para determinar la posición de la última aparición de l en Coding For All People.
-# 23. Utilice la función de índice o de búsqueda para encontrar la posición de la primera aparición de la palabra "because" en la siguiente oración: "No se puede terminar una oración con because porque because es una conjunción".
-# 24. Utilice rindex para encontrar la posición de la última aparición de la palabra because en la siguiente oración: 'No se puede terminar una oración con because porque because es una conjunción'.
-# 25. Elimina la frase "porque porque porque" de la siguiente oración: "No puedes terminar una oración con porque porque porque es una conjunción".
-# 26. Encuentra la posición de la primera aparición de la palabra 'because' en la siguiente oración: 'No puedes terminar una oración con because porque because es una conjunción'.
-# 27. Elimina la frase "porque porque porque" de la siguiente oración: "No puedes terminar una oración con porque porque porque es una conjunción".
-# 28. ¿'Coding For All' comienza con la subcadena Coding ?
-# 29. ¿"Coding For All" termina con una subcadena "coding" ?
-# 30. ' Codificación para todos ', elimina los espacios finales izquierdo y derecho en la cadena dada.
-# 31. ¿Cuál de las siguientes variables devuelve True cuando usamos el método isidentifier()?
+
+print(company.rfind('l'))
+
+# 23. Utilice la función de índice o de búsqueda para encontrar la posición de la primera aparición
+# de la palabra "because" en la siguiente oración: "No se puede terminar una oración con because
+# porque because es una conjunción".
+
+phrase = "No se puede terminar una oración con because porque because es una conjunción"
+print(phrase.find('because'))
+
+# 24. Utilice rindex para encontrar la posición de la última aparición de la palabra because en la siguiente oración:
+# 'No se puede terminar una oración con because porque because es una conjunción'.
+
+phrase = 'No se puede terminar una oración con because porque because es una conjunción'
+print(phrase.rfind('because'))
+
+# 25. Elimina la frase "porque porque porque" de la siguiente oración:
+# "No puedes terminar una oración con porque porque porque es una conjunción".
+
+phrase = "No puedes terminar una oración con porque porque porque es una conjunción"
+phrase_1 = phrase.replace("porque porque porque ","")
+print(phrase_1)
+
+# 26. ' Codificación para todos ', elimina los espacios finales izquierdo y derecho en la cadena dada.
+
+phrase = ' Codificación para todos '
+print(len(phrase))
+phrase_1 = phrase.strip()
+print(phrase_1)
+print(len(phrase_1))
+
+# 29. ¿Cuál de las siguientes variables devuelve True cuando usamos el método isidentifier()?
 #   - 30DaysOfPython
 #   - treinta días de Python
-# 32. La siguiente lista contiene los nombres de algunas bibliotecas de Python: ['Django', 'Flask', 'Bottle', 'Pyramid', 'Falcon']. Une la lista con una cadena de hash con espacios.
-# 33. Utilice la secuencia de escape de nueva línea para separar las siguientes oraciones.
+
+text_1 = '30DaysOfPython'
+text_2 = 'treinta días de Python'
+print(text_1.isidentifier())
+print(text_2.isidentifier())
+
+# 30. La siguiente lista contiene los nombres de algunas bibliotecas de Python:
+# ['Django', 'Flask', 'Bottle', 'Pyramid', 'Falcon']. Une la lista con un "hash string" (almohadilla: #) con espacios.
+
+library = ['Django', 'Flask', 'Bottle', 'Pyramid', 'Falcon']
+print(' # '.join(library))
+
+# 31. Utilice la secuencia de escape de nueva línea para separar las siguientes oraciones.
 #   - I am enjoying this challenge.
 #   - I just wonder what is next.
-# 34. Utilice una secuencia de escape de tabulación para escribir las siguientes líneas.
+
+
+
+# 32. Utilice una secuencia de escape de tabulación para escribir las siguientes líneas.
 #   -  Name      Age     Country   City
 #   - Asabeneh  250     Finland   Helsinki
-# 35. Utilice el método de formato de cadena para mostrar lo siguiente:
+
+
+
+# 33. Utilice el método de formato de cadena para mostrar lo siguiente:
 #   - radius = 10
 #   - area = 3.14 * radius ** 2
 #   - The area of a circle with radius 10 is 314 meters square.
-# 36. Realice lo siguiente utilizando métodos de formato de cadena:
+
+
+
+# 34. Realice lo siguiente utilizando métodos de formato de cadena:
 #   - 8 + 6 = 14
 #   - 8 - 6 = 2
 #   - 8 * 6 = 48
