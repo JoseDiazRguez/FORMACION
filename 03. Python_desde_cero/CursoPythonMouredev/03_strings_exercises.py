@@ -149,20 +149,22 @@ print(' # '.join(library))
 #   - I am enjoying this challenge.
 #   - I just wonder what is next.
 
-
+print("- I am enjoying this challenge.\n- I just wonder what is next.")
 
 # 32. Utilice una secuencia de escape de tabulación para escribir las siguientes líneas.
 #   -  Name      Age     Country   City
 #   - Asabeneh  250     Finland   Helsinki
 
-
+print("- Name\tAge\tCountry\tCity\n- Asabeneh\t250\tFinland\tHelsinki")
 
 # 33. Utilice el método de formato de cadena para mostrar lo siguiente:
 #   - radius = 10
 #   - area = 3.14 * radius ** 2
 #   - The area of a circle with radius 10 is 314 meters square.
 
-
+radius = 10
+area = 3.14 * radius ** 2
+print(f"The area of a circle with radius {radius} is {area} meters square.")
 
 # 34. Realice lo siguiente utilizando métodos de formato de cadena:
 #   - 8 + 6 = 14
@@ -172,3 +174,13 @@ print(' # '.join(library))
 #   - 8 % 6 = 2
 #   - 8 // 6 = 1
 #   - 8 ** 6 = 262144
+
+a = 8
+b = 6
+print(f"{a} + {b} = {a + b}")
+print(f"{a} - {b} = {a - b}")
+print(f"{a} * {b} = {a * b}")
+print(f"{a} / {b} = {a / b:.2f}")
+print(f"{a} % {b} = {a % b}")
+print(f"{a} // {b} = {a // b}")
+print(f"{a} ** {b} = {a ** b}")
